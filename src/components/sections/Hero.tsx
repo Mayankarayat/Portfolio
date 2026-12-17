@@ -52,7 +52,7 @@ export function Hero() {
               <Icon name="arrowDown" size={16} />
             </a>
             <a href={profile.resume} download className="btn btn-ghost">
-              Download résumé
+              Download Resume
               <Icon name="download" size={16} />
             </a>
             <ul className="ml-1 flex items-center gap-1" aria-label="Social profiles">

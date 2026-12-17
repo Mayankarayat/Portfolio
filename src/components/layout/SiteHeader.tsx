@@ -100,7 +100,7 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-2">
           <a href={profile.resume} download className="btn btn-ghost hidden !px-4 !py-2 text-sm md:inline-flex">
-            Résumé
+            Resume
             <Icon name="download" size={15} />
           </a>
           <button
@@ -138,7 +138,7 @@ export function SiteHeader() {
             ))}
           </ul>
           <a href={profile.resume} download className="btn btn-primary mt-8 justify-center">
-            Download résumé
+            Download Resume
             <Icon name="download" size={16} />
           </a>
         </nav>
